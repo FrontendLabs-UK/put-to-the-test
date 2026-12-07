@@ -1,0 +1,63 @@
+{
+ "qwen25": {
+  "served": "qwen2.5-32b-instruct",
+  "hf_repo": "Qwen/Qwen2.5-32B-Instruct-AWQ",
+  "revision": "5c7cb76a268fc6cfbb9c4777eb24ba6e27f9ee6c",
+  "gpu": 0,
+  "vllm_container": "x001-qwen",
+  "vllm_port": 8101,
+  "proxy_port": 8201,
+  "tool_parser": "hermes",
+  "reasoning_parser": null,
+  "sampling": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "repetition_penalty": 1.05,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0
+  }
+ },
+ "glm47f": {
+  "served": "glm-4.7-flash",
+  "hf_repo": "local snapshot GLM-4.7-Flash (tree digest in environment.json)",
+  "revision": null,
+  "gpu": 1,
+  "vllm_container": "x001-glm",
+  "vllm_port": 8102,
+  "proxy_port": 8202,
+  "tool_parser": "glm47",
+  "reasoning_parser": "glm47",
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "top_k": -1,
+   "min_p": 0.0,
+   "repetition_penalty": 1.0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0
+  }
+ },
+ "qwen3": {
+  "served": "qwen3-32b",
+  "hf_repo": "Qwen/Qwen3-32B-AWQ",
+  "revision": "0499c3ac83fdef8810b907a23894ba91e95eddd8",
+  "gpu": 0,
+  "vllm_container": "x001-qwen3",
+  "vllm_port": 8103,
+  "proxy_port": 8203,
+  "tool_parser": "hermes",
+  "reasoning_parser": "qwen3",
+  "sampling": {
+   "temperature": 0.6,
+   "top_p": 0.95,
+   "top_k": 20,
+   "min_p": 0.0,
+   "repetition_penalty": 1.0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0
+  },
+  "sampling_source": "generation_config.json of revision 0499c3ac (temperature 0.6, top_p 0.95, top_k 20); other fields neutral; frozen 2026-12-03 17:22Z before any qwen3 run"
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "seed": 20261203,
+ "pilot_n": 10,
+ "tasks_json_sha256": "2cff5011d9d9d9c585b06ded1a442e87ed72e3b8247ce222e501f09bf5726c9e",
+ "order": [
+  {
+   "rank": 1,
+   "task": "rs-archive-clone",
+   "category": "Software",
+   "set": "pilot"
+  },
+  {
+   "rank": 2,
+   "task": "coq-block-bound",
+   "category": "Science",
+   "set": "pilot"
+  },
+  {
+   "rank": 3,
+   "task": "production-planning",
+   "category": "Operations",
+   "set": "pilot"
+  },
+  {
+   "rank": 4,
+   "task": "embedding-drift-monitor",
+   "category": "ML",
+   "set": "pilot"
+  },
+  {
+   "rank": 5,
+   "task": "bun-sourcemap-leak",
+   "category": "Software",
+   "set": "pilot"
+  },
+  {
+   "rank": 6,
+   "task": "freecad-platform-drawing",
+   "category": "Hardware",
+   "set": "pilot"
+  },
+  {
+   "rank": 7,
+   "task": "biped-contact-dynamics",
+   "category": "Science",
+   "set": "pilot"
+  },
+  {
+   "rank": 8,
+   "task": "formal-crypto",
+   "category": "Security",
+   "set": "pilot"
+  },
+  {
+   "rank": 9,
+   "task": "payments-pipeline-fix",
+   "category": "Software",
+   "set": "pilot"
+  },
+  {
+   "rank": 10,
+   "task": "music-harmony",
+   "category": "Media",
+   "set": "pilot"
+  },
+  {
+   "rank": 11,
+   "task": "cargo-flight-dispatch",
+   "category": "Operations",
+   "set": "primary"
+  },
+  {
+   "rank": 12,
+   "task": "gsea-proteomics",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 13,
+   "task": "distributed-dedup",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 14,
+   "task": "pretrain-shard-corruption",
+   "category": "ML",
+   "set": "primary"
+  },
+  {
+   "rank": 15,
+   "task": "wdm-design",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 16,
+   "task": "nextjs-performance",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 17,
+   "task": "intrastat-meldung",
+   "category": "Operations",
+   "set": "primary"
+  },
+  {
+   "rank": 18,
+   "task": "retro-console-soc",
+   "category": "Hardware",
+   "set": "primary"
+  },
+  {
+   "rank": 19,
+   "task": "shadow-relay",
+   "category": "Security",
+   "set": "primary"
+  },
+  {
+   "rank": 20,
+   "task": "react-lead-form",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 21,
+   "task": "glycan-ms2-elucidation",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 22,
+   "task": "sglang-qwen-burst",
+   "category": "ML",
+   "set": "primary"
+  },
+  {
+   "rank": 23,
+   "task": "wal-recovery-ordering",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 24,
+   "task": "layout-config-recreation",
+   "category": "Media",
+   "set": "primary"
+  },
+  {
+   "rank": 25,
+   "task": "freight-dispatch-shift",
+   "category": "Operations",
+   "set": "primary"
+  },
+  {
+   "rank": 26,
+   "task": "protein-autointerp-disulfide",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 27,
+   "task": "live-database-cutover",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 28,
+   "task": "vllm-deepseek-streaming",
+   "category": "ML",
+   "set": "primary"
+  },
+  {
+   "rank": 29,
+   "task": "foodstuff-beta-activity",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 30,
+   "task": "photonic-waveguide-routing",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 31,
+   "task": "freecad-spring-clip",
+   "category": "Hardware",
+   "set": "primary"
+  },
+  {
+   "rank": 32,
+   "task": "fin-saccr-rwa",
+   "category": "Operations",
+   "set": "primary"
+  },
+  {
+   "rank": 33,
+   "task": "html-js-filter",
+   "category": "Security",
+   "set": "primary"
+  },
+  {
+   "rank": 34,
+   "task": "kv-live-surgery",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 35,
+   "task": "sound-change-cascade",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 36,
+   "task": "vpp-loss-divergence",
+   "category": "ML",
+   "set": "primary"
+  },
+  {
+   "rank": 37,
+   "task": "telecom-entity-resolution",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 38,
+   "task": "ks-solver-cpp",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 39,
+   "task": "medical-claims-processing",
+   "category": "Operations",
+   "set": "primary"
+  },
+  {
+   "rank": 40,
+   "task": "layout-config-recreation2",
+   "category": "Media",
+   "set": "primary"
+  },
+  {
+   "rank": 41,
+   "task": "vba-userform-port",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 42,
+   "task": "lake-temp-glm",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 43,
+   "task": "batched-eval-parity",
+   "category": "ML",
+   "set": "primary"
+  },
+  {
+   "rank": 44,
+   "task": "mvcc-lsm-compaction",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 45,
+   "task": "cad-model",
+   "category": "Hardware",
+   "set": "primary"
+  },
+  {
+   "rank": 46,
+   "task": "uefi-bootkit",
+   "category": "Security",
+   "set": "primary"
+  },
+  {
+   "rank": 47,
+   "task": "ctr-optimization",
+   "category": "Operations",
+   "set": "primary"
+  },
+  {
+   "rank": 48,
+   "task": "vf2-speedup-networkx",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 49,
+   "task": "takens-embedding-lean",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 50,
+   "task": "mp-checkpoint-consolidation",
+   "category": "ML",
+   "set": "primary"
+  },
+  {
+   "rank": 51,
+   "task": "cumulative-layout-shift",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 52,
+   "task": "atrx-vep-crispr",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 53,
+   "task": "heat-pump-warranty",
+   "category": "Operations",
+   "set": "primary"
+  },
+  {
+   "rank": 54,
+   "task": "data-anonymization",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 55,
+   "task": "satb-audio-transcription",
+   "category": "Media",
+   "set": "primary"
+  },
+  {
+   "rank": 56,
+   "task": "freecad-impeller",
+   "category": "Hardware",
+   "set": "primary"
+  },
+  {
+   "rank": 57,
+   "task": "hof-topology-interpenetration",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 58,
+   "task": "interleaved-vigenere",
+   "category": "Security",
+   "set": "primary"
+  },
+  {
+   "rank": 59,
+   "task": "session-window-debug",
+   "category": "Software",
+   "set": "primary"
+  },
+  {
+   "rank": 60,
+   "task": "risk-scorer-replay",
+   "category": "ML",
+   "set": "primary"
+  },
+  {
+   "rank": 61,
+   "task": "legacy-utility-triage",
+   "category": "Operations",
+   "set": "primary"
+  },
+  {
+   "rank": 62,
+   "task": "roy-polymorph-cn",
+   "category": "Science",
+   "set": "primary"
+  },
+  {
+   "rank": 63,
+   "task": "ontology-kg-querying",
+   "category": "Software",
+   "set": "primary"
+  }
+ ]
+}

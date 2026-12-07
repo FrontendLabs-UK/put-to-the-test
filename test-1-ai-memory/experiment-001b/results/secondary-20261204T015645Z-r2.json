@@ -1,0 +1,160 @@
+{
+ "source_analysis": "analysis-p2-20261204T015645Z-r2.json",
+ "p2_tasks": 71,
+ "p2_context_overflow": {
+  "freehand": {
+   "executions": 71,
+   "with_context_overflow": 40,
+   "ended_on_context_overflow": 40,
+   "passes_among_overflowed": 1
+  },
+  "opencode": {
+   "executions": 71,
+   "with_context_overflow": 10,
+   "ended_on_context_overflow": 0,
+   "passes_among_overflowed": 0
+  }
+ },
+ "p2_both_solved": 5,
+ "p2_union_solved": 17,
+ "p3_ranks_16_25": {
+  "freehandplus": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "freehand": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "opencode": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passes": {
+   "freehandplus": 0,
+   "freehand": 2,
+   "opencode": 1
+  },
+  "n": 10
+ },
+ "p4_ranks_16_23": {
+  "freehand": {
+   "p2": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "p4": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "flips": 1
+  },
+  "opencode": {
+   "p2": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "p4": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "flips": 1
+  },
+  "total_flips": 2,
+  "paired_outcomes": 16
+ },
+ "pilots": {
+  "001": {
+   "glm47f/freehand": {
+    "passes": 0,
+    "n": 10
+   },
+   "glm47f/opencode": {
+    "passes": 0,
+    "n": 10
+   },
+   "qwen25/freehand": {
+    "passes": 0,
+    "n": 10
+   },
+   "qwen25/opencode": {
+    "passes": 0,
+    "n": 10
+   },
+   "qwen3/freehand": {
+    "passes": 0,
+    "n": 10
+   },
+   "qwen3/opencode": {
+    "passes": 0,
+    "n": 10
+   }
+  },
+  "001b": {
+   "glm47f/freehand": {
+    "passes": 0,
+    "n": 10
+   },
+   "glm47f/opencode": {
+    "passes": 1,
+    "n": 10
+   },
+   "qwen3/freehand": {
+    "passes": 0,
+    "n": 10
+   },
+   "qwen3/opencode": {
+    "passes": 0,
+    "n": 10
+   }
+  }
+ }
+}

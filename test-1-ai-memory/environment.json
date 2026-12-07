@@ -1,0 +1,59 @@
+{
+ "001": {
+  "recorded_utc": "2026-12-03T16:02:17+00:00",
+  "protocol_sha256_when_recorded": "07b0fd0441aa3953c1b19f7bf7f48384834e7adfaf4286964e7d320589d52750",
+  "vllm_image": "sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1",
+  "kernel": "7.0.0-43-generic",
+  "packages": [
+   "freehand-ai==0.1.1",
+   "harbor==0.27.0",
+   "litellm==1.112.1"
+  ],
+  "models": {
+   "qwen25": {
+    "files": 12,
+    "bytes": 19340625805,
+    "tree_sha256": "5d64091b22c8c6d6cd90060ab1670427b2f478a597bfbcdcd83f4958069ff7e6"
+   },
+   "glm47f": {
+    "files": 169,
+    "bytes": 62465299828,
+    "tree_sha256": "1b4dbe5c81085d91eb51c230f3da4a16f281efeb5ca9c28b40272953af6a40bf"
+   }
+  },
+  "tasks": {
+   "files": 3571,
+   "bytes": 520460558,
+   "tree_sha256": "c08177f54bf231744cfcfe3ff235c48a23cffe47772f2c74fa6af0c0d74d7686"
+  }
+ },
+ "001b": {
+  "recorded_utc": "2026-12-03T19:07:08+00:00",
+  "protocol_sha256_when_recorded": "80f34b2bcdc11e94c8ea831dac577555f36c6fa5e9cbf2ffa57f5aa4522a70c2",
+  "vllm_image": "sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1",
+  "kernel": "7.0.0-43-generic",
+  "packages": [
+   "freehand-ai==0.1.1",
+   "harbor==0.27.0",
+   "litellm==1.112.1"
+  ],
+  "models": {
+   "qwen3": {
+    "files": 49,
+    "bytes": 19341529822,
+    "tree_sha256": "5421c0c28a0fa031e35651937ed974d523aad0da130efb5472df570a54008fd1"
+   },
+   "glm47f": {
+    "files": 169,
+    "bytes": 62465299828,
+    "tree_sha256": "1b4dbe5c81085d91eb51c230f3da4a16f281efeb5ca9c28b40272953af6a40bf"
+   }
+  },
+  "tasks": {
+   "files": 1355,
+   "bytes": 58322214,
+   "tree_sha256": "1fc76562006fb503c233cffe4873eefb63e4e9d7fad05758a408c29daf27d90b"
+  }
+ },
+ "note": "Summary of the manifests written when each pilot started. Per-file hashes and local paths are left out."
+}

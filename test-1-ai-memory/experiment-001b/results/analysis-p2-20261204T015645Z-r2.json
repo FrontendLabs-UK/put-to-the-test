@@ -1,0 +1,180 @@
+{
+ "experiment": "001b",
+ "phase": "p2",
+ "ranks": "16-87",
+ "expected_tasks": 72,
+ "unfinished_blocks": [],
+ "models": {
+  "glm47f": {
+   "status": "complete",
+   "n_tasks_analysed": 71,
+   "not_applicable": {
+    "qemu-startup": [
+     {
+      "harness": "opencode",
+      "evidence": [
+       {
+        "execution": "x001b-glm47f-opencode-p2-s2-r42-a1-e1",
+        "exception_type": "NonZeroAgentExitCodeError",
+        "mirror_error": "Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/node-form-data/node-form-data_3.0.0-2%2bdeb11u1_all.deb  404"
+       },
+       {
+        "execution": "x001b-glm47f-opencode-p2-s2-r42-a1-e2",
+        "exception_type": "NonZeroAgentExitCodeError",
+        "mirror_error": "Failed to fetch http://deb.debian.org/debian-security/pool/updates/main/n/node-form-data/node-form-data_3.0.0-2%2bdeb11u1_all.deb  404"
+       }
+      ]
+     }
+    ]
+   },
+   "missing_pairs": [],
+   "final_invalid_counted_as_fail": [],
+   "discordant_opencode_only": 6,
+   "discordant_freehand_only": 6,
+   "mcnemar_p_two_sided": 1.0,
+   "diff_opencode_minus_freehand": 0.0,
+   "bootstrap_95ci": [
+    -0.0986,
+    0.0986
+   ],
+   "floor_inconclusive": false,
+   "per_harness": {
+    "freehand": {
+     "passes": 11,
+     "n": 71,
+     "median_input_tokens": 359435,
+     "median_output_tokens": 11297,
+     "median_model_calls": 33,
+     "median_duration_s": 317.7,
+     "unknown_usage_attempts": [],
+     "proxy_count_mismatch": [],
+     "rejected_requests_total": 40,
+     "gpu_wh": 683.1,
+     "energy_unknown_blocks": [],
+     "gpu_hours": 1.65,
+     "wh_per_success": 62.1,
+     "gbp_per_success": 0.1355,
+     "subblocks": [
+      {
+       "subblock": 1,
+       "passes": 3,
+       "gpu_wh": 188.6,
+       "gpu_hours": 0.441,
+       "wh_per_success": 62.9,
+       "gbp_per_success": 0.1334
+      },
+      {
+       "subblock": 2,
+       "passes": 0,
+       "gpu_wh": 192.6,
+       "gpu_hours": 0.466,
+       "wh_per_success": "no successes",
+       "gbp_per_success": "no successes"
+      },
+      {
+       "subblock": 3,
+       "passes": 4,
+       "gpu_wh": 125.6,
+       "gpu_hours": 0.302,
+       "wh_per_success": 31.4,
+       "gbp_per_success": 0.0682
+      },
+      {
+       "subblock": 4,
+       "passes": 4,
+       "gpu_wh": 176.2,
+       "gpu_hours": 0.441,
+       "wh_per_success": 44.0,
+       "gbp_per_success": 0.0992
+      }
+     ],
+     "subblock_range": {
+      "wh_per_success": [
+       31.4,
+       62.9
+      ],
+      "gbp_per_success": [
+       0.0682,
+       0.1334
+      ]
+     },
+     "gbp_inputs": {
+      "per_kwh": 0.25,
+      "per_gpu_hour": 0.8
+     }
+    },
+    "opencode": {
+     "passes": 11,
+     "n": 71,
+     "median_input_tokens": 449280.0,
+     "median_output_tokens": 9610.0,
+     "median_model_calls": 31.5,
+     "median_duration_s": 442.0,
+     "unknown_usage_attempts": [
+      "x001b-glm47f-opencode-p2-s3-r56-a1-e1",
+      "x001b-glm47f-opencode-p2-s3-r69-a1-e1",
+      "x001b-glm47f-opencode-p2-s4-r70-a1-e1"
+     ],
+     "proxy_count_mismatch": [],
+     "rejected_requests_total": 12,
+     "gpu_wh": 1065.0,
+     "energy_unknown_blocks": [],
+     "gpu_hours": 3.123,
+     "wh_per_success": 96.8,
+     "gbp_per_success": 0.2514,
+     "subblocks": [
+      {
+       "subblock": 1,
+       "passes": 4,
+       "gpu_wh": 278.3,
+       "gpu_hours": 0.799,
+       "wh_per_success": 69.6,
+       "gbp_per_success": 0.1772
+      },
+      {
+       "subblock": 2,
+       "passes": 3,
+       "gpu_wh": 148.5,
+       "gpu_hours": 0.435,
+       "wh_per_success": 49.5,
+       "gbp_per_success": 0.1285
+      },
+      {
+       "subblock": 3,
+       "passes": 1,
+       "gpu_wh": 464.7,
+       "gpu_hours": 1.382,
+       "wh_per_success": 464.7,
+       "gbp_per_success": 1.2219
+      },
+      {
+       "subblock": 4,
+       "passes": 3,
+       "gpu_wh": 173.4,
+       "gpu_hours": 0.507,
+       "wh_per_success": 57.8,
+       "gbp_per_success": 0.1496
+      }
+     ],
+     "subblock_range": {
+      "wh_per_success": [
+       49.5,
+       464.7
+      ],
+      "gbp_per_success": [
+       0.1285,
+       1.2219
+      ]
+     },
+     "gbp_inputs": {
+      "per_kwh": 0.25,
+      "per_gpu_hour": 0.8
+     }
+    }
+   }
+  }
+ },
+ "holm": {
+  "glm47f": 1.0
+ }
+}
