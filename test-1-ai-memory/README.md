@@ -69,3 +69,7 @@ To reproduce a published count: of the Freehand rows, 48 have `peak_prompt_token
 - **Raw logs, and the original git history.**
 
 People, machines, internal services and chat channels have been removed from the protocols, change logs and code comments. No rule or result was changed.
+
+## Licence
+
+Code: [MIT](../LICENSE). Data and documents: [CC BY 4.0](../LICENSE-DATA.md), so you may reuse them if you credit Frontend Labs.
