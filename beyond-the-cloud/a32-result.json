@@ -1,0 +1,26 @@
+{
+ "result": "EVERYTHING AS PROMISED",
+ "problems": [],
+ "decisions": "5752 of 5752 the same as the reference",
+ "lists": 216,
+ "references": 1148,
+ "milliseconds": {
+  "median": 92,
+  "p95": 142,
+  "slowest": 306
+ },
+ "diagnostics": {
+  "library": "0.6.0-alpha.1",
+  "platform": "android",
+  "runtime": "1.28.0",
+  "pack": {
+   "name": "logos-bible-en",
+   "version": "0.6.0",
+   "indexSha256": "f2140a1b40a46391274dc91c3f2952d9425bc39c49cfb247d5dd59285306defe"
+  },
+  "passages": 14062,
+  "themes": 5798,
+  "openMs": 1315.707923,
+  "lastSearchMs": 49.362077
+ }
+}

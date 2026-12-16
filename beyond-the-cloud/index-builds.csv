@@ -1,0 +1,14 @@
+finished_gmt,what,scope,seconds,how_the_time_was_taken
+2026-12-14 11:31:43,first complete index,"14,552 passages, 49,241 topic names, 53 example sentences",165,printed by the program itself
+2026-12-14 13:45,"second version, with fewer topics","14,062 passages, 5,800 topic names",142,noted from the output of the program
+2026-12-14 19:04:41,version 0.3,"14,062 passages, 5,798 topic names",223,start and end of the log file
+2026-12-14 19:11:26,version 0.3,"14,062 passages, 5,798 topic names",126,start and end of the log file
+2026-12-14 22:28:15,version 0.3,"14,062 passages, 5,798 topic names",125,start and end of the log file
+2026-12-16 05:07:26,version 0.6,"14,062 passages, 5,798 topic names, all 31,086 verses in two translations, learnt rules",708,start and end of the log file
+2026-12-16 06:45:45,version 0.6,"14,062 passages, 5,798 topic names, all 31,086 verses in two translations, learnt rules",460,start and end of the log file
+2026-12-16 07:09:39,version 0.6,"14,062 passages, 5,798 topic names, all 31,086 verses in two translations, learnt rules",948,start and end of the log file
+2026-12-16 07:42:47,version 0.6,"14,062 passages, 5,798 topic names, all 31,086 verses in two translations, learnt rules",455,start and end of the log file
+2026-12-16 10:37:53,version 0.6,"14,062 passages, 5,798 topic names, all 31,086 verses in two translations, learnt rules",613,start and end of the log file
+2026-12-16 11:29:40,version 0.6,"14,062 passages, 5,798 topic names, all 31,086 verses in two translations, learnt rules",892,start and end of the log file
+2026-12-16 12:37:57,version 0.6,"14,062 passages, 5,798 topic names, all 31,086 verses in two translations, learnt rules",578,start and end of the log file
+2026-12-16 13:09:45,"version 0.6, rebuilt from its sources after the release candidate","14,062 passages, 5,798 topic names, all 31,086 verses in two translations, learnt rules",920,start and end of the log file
