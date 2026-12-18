@@ -54,6 +54,18 @@ The 28.7 °C before the run is not in this file. We read it at 14:48:27 GMT, bef
 
 All builds ran on one M4 Mac mini with 32 GB of memory, on its processor (CPU) only. `seconds` covers the whole build from start to finish, not only the embeddings. Compare with care: the first build and the later ones aren't the same job. The column `scope` says what each one covered, and `how_the_time_was_taken` says how we know.
 
+## Further figures
+
+Our articles quote these figures as well. They are counts only: the questions, the messages and the code that they come from belong to the same private project.
+
+| File | Contents |
+|---|---|
+| `android-7-references.json` | Typed Bible references on a virtual phone with Android 7.0: how many were read wrongly before a fix, why, and what changed |
+
+## Checksums
+
+`SHA256SUMS` holds the SHA-256 checksum of every file here except this README. To check them, run `shasum -a 256 -c SHA256SUMS` in this folder.
+
 ## What is not here
 
 - **The library, its pack, the questions and the reference answers.** They belong to a private project.

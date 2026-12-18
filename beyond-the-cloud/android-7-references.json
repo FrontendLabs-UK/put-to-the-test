@@ -1,0 +1,9 @@
+{
+ "what": "Typed Bible references on a virtual phone with Android 7.0, during the work on Logos 0.6, before a fix",
+ "references": 7173,
+ "readWrongly": 2,
+ "how": "searched by meaning instead of opened as the place that was typed",
+ "cause": "Android 7 writes the word \"null\" into a replacement where an optional group of a pattern took no part in the match. Newer versions leave a gap.",
+ "fix": "The engine puts the groups in itself. Every version now has to pass the reference tests on Android 7 as well before it goes out.",
+ "source": "our review records of Logos 0.6, finding RY-14 (private)"
+}
