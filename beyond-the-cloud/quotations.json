@@ -1,0 +1,17 @@
+{
+ "what": "How often the right verse came first when a program typed in a quotation, Logos 0.6.0-alpha.1. The quotations were cut from the texts by a program and counted by a program. This says how well the search recognises wording, and not how well it answers a question.",
+ "bereanStandardBible": {
+  "wholeVerses": { "typed": 1000, "first": 996 }
+ },
+ "worldEnglishBible": {
+  "firstIn100": { "wholeVerses": 91, "piecesOfEightWords": 60, "piecesOfFourWords": 28 }
+ },
+ "helpMessageInsteadIn100": { "from": 5, "to": 7, "note": "for these quotations of the Berean Standard Bible the answer is a help message, without any passages" },
+ "whatIsShipped": {
+  "files": 21,
+  "packedBytes": 112713556,
+  "modelBytes": 133093490,
+  "text": "no ready-to-display verse text: the text files hold single words and topic names"
+ },
+ "source": "the guide of Logos 0.6.0-alpha.1, \"Known limits\", and its published pack (private)"
+}

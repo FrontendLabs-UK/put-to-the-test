@@ -61,6 +61,7 @@ Our articles quote these figures as well. They are counts only: the questions, t
 | File | Contents |
 |---|---|
 | `android-7-references.json` | Typed Bible references on a virtual phone with Android 7.0: how many were read wrongly before a fix, why, and what changed |
+| `quotations.json` | How often the right verse came first when a program typed in a quotation, in two translations, and what the search ships: the number of its files and their size |
 
 ## Checksums
 
