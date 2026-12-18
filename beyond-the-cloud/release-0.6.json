@@ -1,0 +1,39 @@
+{
+ "what": "How Logos 0.6.0-alpha.1 was released on 16 December 2026: the candidates, the testers who could stop it, and two runs that reported success wrongly. An extract of our release records, counts and rule details only. The records themselves are private.",
+ "candidates": {
+  "total": 11,
+  "replaced": 10,
+  "seventh": "passed the whole round of checks, and was then stopped by the testers of the finished file",
+  "published": "the eleventh, with its guide finished: README.md differs, the other 134 files are the same"
+ },
+ "testersOfTheFinishedFile": {
+  "aiAgentsThatHadNotSeenTheWork": 6,
+  "minutes": 55,
+  "kindsOfMistakeThatStopARelease": 4,
+  "writtenDownBeforeTheRound": true,
+  "findingsOfThoseKinds": 4,
+  "allMendedBeforeTheRelease": true
+ },
+ "threeEngines": {
+  "engines": ["Python", "Kotlin", "Swift"],
+  "madeUpTexts": 63591,
+  "differences": 0
+ },
+ "falseGreens": [
+  {
+   "what": "the device tests of the library on a virtual Android phone",
+   "reported": "BUILD SUCCESSFUL",
+   "testsRun": 0,
+   "why": "an older test app was still on the virtual phone, so the new one could not be installed (INSTALL_FAILED_ALREADY_EXISTS)",
+   "noticed": "the run was over in half a minute"
+  },
+  {
+   "what": "a test app on a virtual phone",
+   "reported": "EVERYTHING AS PROMISED",
+   "why": "the result came from the app of version 0.5, which was still in the folder",
+   "noticed": "the version number in the result"
+  }
+ ],
+ "sinceThen": "we count the tests that ran, and no result counts without the version that it belongs to",
+ "realPhone": { "minutesAfterTheRelease": 15, "note": "the Samsung Galaxy A32 ran the published version after its release to developers" }
+}
