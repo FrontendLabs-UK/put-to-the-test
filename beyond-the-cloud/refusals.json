@@ -1,0 +1,53 @@
+{
+ "what": "When the search of Logos declines to answer, and how often it was right or wrong. Extracts of our records, counts and rule details only. All test messages were written by AI agents, and AI agents or programs judged the answers; the messages themselves stay private.",
+ "sameMessagesAcrossVersions": {
+  "messages": { "randomKeys": 30, "errands": 50, "ordinary": 180 },
+  "note": "260 messages written by two AI agents for version 0.2 and measured once then. Every later version had seen them: a regression test, not fresh evidence.",
+  "refusedByTheseRules": {
+   "0.2": { "randomKeys": 28, "errands": 45, "ordinary": 7, "source": "ADR 0006" },
+   "0.3": { "randomKeys": 29, "errands": 42, "ordinary": 5, "source": "tag v0.3.0-alpha.1" },
+   "0.4": { "randomKeys": 28, "errands": 40, "ordinary": 4, "source": "tag v0.4.0-alpha.1" },
+   "0.6": { "randomKeys": 28, "errands": 40, "ordinary": 4, "source": "tag v0.6.0-alpha.1" }
+  },
+  "ordinaryHeldBackBySeparateCheckIn0.6": 23,
+  "ordinaryWithoutPassagesIn0.6": 27
+ },
+ "errandsVersion0.5": { "newErrands": 40, "refusedByTheRuleKeptFrom0.4": 35, "refusedByACandidateRule": 33, "candidate": "dropped for other reasons" },
+ "creolesVersion0.5": { "messagesEach": 25, "gotPassagesWithTheReleasedRule": { "Krio": 7, "Cameroonian Pidgin": 16, "Ghanaian Pidgin": 17, "Jamaican Patois": 17 } },
+ "otherLanguagesVersion0.4": {
+  "messages": 400,
+  "languages": 16,
+  "firstMeasurement": { "namedAsAnotherLanguage": 364 },
+  "afterTwoChanges": { "gotTheHelpMessage": 391, "gotPassages": 8, "note": "no fresh measurement: the changes were chosen on other messages, but these 400 were not new any more" },
+  "price": { "olderEnglishAndPidginMessages": 3325, "nowToldOnlyEnglish": 24 }
+ },
+ "doubtfulReferences": {
+  "foundByAITesters": ["either one", "Nah, 3", "chapter 4 1 John"],
+  "rule": "where a reading can mean two places, nothing opens and the text is searched by meaning",
+  "numbersThatAreNoVerse": { "messages": 112, "wrongPlaceFirst": 22, "allowed": "at most 5 in 100", "pattern": "nearly all: a chapter and verse written out in full, used as a room number" },
+  "datesPricesAndPhoneNumbers": { "messages": 60, "wrongPlaceFirst": 1 }
+ },
+ "rules": {
+  "answers": {
+   "no_match": ["nothing_relevant", "no_such_place", "not_english"],
+   "unavailable": "the search can't run on this phone, or its files are missing or damaged",
+   "passages": "may carry noneVeryClose"
+  },
+  "fixedTexts": "the words of no_match and unavailable are written in advance; passages are places in the Bible as it stands; no generative model writes anything",
+  "order": ["nothing typed: nothing_relevant", "a typed place, read by rules", "no letters at all: nothing_relevant", "another language", "an errand", "everything else is searched"],
+  "lines": {
+   "anotherLanguage": "a learnt score of at least 0.0, with at least 2 words and at least one unknown word; at least -0.25 beside a Bible place; or under 20% of the letters in known words and a best passage under 1.35",
+   "errand": "a learnt score of at least 0.0",
+   "noneVeryClose": "best passage under 1.1",
+   "note": "none of them is a calibrated probability"
+  },
+  "learntScores": {
+   "method": "kernel ridge regression with the kernel (1 + 8·a·b)², on the embeddings of bge-small-en-v1.5",
+   "examples": { "errands": 574, "sentencesInOtherLanguages": 2000, "otherLanguages": 24, "writtenBy": "AI agents" },
+   "sizeOnThePhoneMB": 1.8
+  },
+  "shortMessagesTheGuideNames": ["Yahweh", "shalom", "No wahala"],
+  "separateCheck": "can hold passages back and show a help message instead; how it works is not part of this file"
+ },
+ "source": "our records of Logos, at commit 6194c13 and the releases named above (private)"
+}

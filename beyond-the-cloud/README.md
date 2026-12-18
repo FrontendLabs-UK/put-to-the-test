@@ -63,6 +63,7 @@ Our articles quote these figures as well. They are counts only: the questions, t
 | `android-7-references.json` | Typed Bible references on a virtual phone with Android 7.0: how many were read wrongly before a fix, why, and what changed |
 | `quotations.json` | How often the right verse came first when a program typed in a quotation, in two translations, and what the search ships: the number of its files and their size |
 | `release-0.6.json` | How version 0.6.0-alpha.1 was released: the candidates, the testers who could stop it, and two runs that reported success wrongly |
+| `refusals.json` | When the search declines to answer: the same 260 messages through four released versions, the other tests, and the rules and their lines |
 
 ## Checksums
 
